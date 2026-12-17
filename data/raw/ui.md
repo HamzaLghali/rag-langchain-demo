@@ -1,0 +1,26 @@
+---
+title: Build a chat UI
+description: Connect a chat UI to your agent with useStream and a component library such as AI Elements or CopilotKit
+---
+
+Connect your agent to a chat UI with @[`useStream`], then render it with one of the component libraries below. `useStream` works with both [local](/oss/langchain/studio) and [deployed](/oss/langchain/deploy) agents. For patterns like tool calls, human-in-the-loop, and time travel, see the [frontend overview](/oss/langchain/frontend/overview).
+
+## Component libraries
+
+<CardGroup cols={2}>
+  <Card title="AI Elements" icon="package" href="/oss/langchain/frontend/integrations/ai-elements">
+    Composable shadcn/ui-based components for AI chat. Drop in `Conversation`, `Message`, `Tool`, and `Reasoning` and wire them directly to `stream.messages`.
+  </Card>
+  <Card title="CopilotKit" icon="package" href="/oss/langchain/frontend/integrations/copilotkit">
+    Full AI chat runtime with structured generative UI support. Add a custom CopilotKit endpoint to your LangGraph deployment, then render dynamic component trees in React.
+  </Card>
+  <Card title="assistant-ui" icon="package" href="/oss/langchain/frontend/integrations/assistant-ui">
+    Headless React framework with a full runtime layer. Bridge `useStream` to `AssistantRuntimeProvider` via the `useExternalStoreRuntime` adapter.
+  </Card>
+  <Card title="OpenUI" icon="package" href="/oss/langchain/frontend/integrations/openui">
+    Generative UI library that lets the agent produce complete, interactive dashboards in a declarative component DSL. Purpose-built for data-rich, report-style UIs.
+  </Card>
+</CardGroup>
+
+
+Source : https://docs.langchain.com/oss/python/langchain/ui (LangChain docs, MIT)
