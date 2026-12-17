@@ -1,0 +1,5 @@
+{"question": "How do I split documents into chunks before embedding them?", "sources": ["chunking.md"]}
+{"question": "How can I make a model return a Pydantic object instead of free text?", "sources": ["structured-output.md"]}
+{"question": "How do I pause an agent so a human can approve a tool call?", "sources": ["human-in-the-loop.md"]}
+{"question": "How do I connect an agent to tools exposed by an MCP server?", "sources": ["mcp__index.md", "mcp__tools.md", "mcp__connections.md"]}
+{"question": "How does an agent remember facts about a user across conversations?", "sources": ["long-term-memory.md"]}
